@@ -6,8 +6,6 @@ Welcome to this project.
 * [David Páez](http://davpaez.wordpress.com)
 * [Mauricio Sánchez](http://risk-reliability.uniandes.edu.co/wiki/doku.php?id=mauricio_sanchez-silva "Mauricio Sanchez")
 
-Affiliation: Universidad de los Andes. Bogotá, Colombia.
-
 ## Introduction
 
 ### What is this model for?
