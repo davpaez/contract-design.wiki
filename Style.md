@@ -1,6 +1,4 @@
-# Style
-
-## Types of methods
+# Types of methods
 
 1. Constructor method
 2. Accessor method
