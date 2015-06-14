@@ -11,4 +11,4 @@
 
 ## Development
 
-- Style [Style](Style)
+- [Code style](Style)
