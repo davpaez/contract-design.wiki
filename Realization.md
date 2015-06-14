@@ -1,6 +1,4 @@
-# Realization class
-
-## Methods
+# Methods
 The Realization class include the methods:
 
 - run()
@@ -12,7 +10,7 @@ The Realization class include the methods:
 
 All these methods will be described:
 
-### executeVolMaint()
+## executeVolMaint()
 
 1. Confirm execution of operation
 2. Calculate which performance will Infrastructure have at the time of the voluntary maintenance
