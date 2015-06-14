@@ -2,7 +2,7 @@
 
 ## Getting started
 
-- Theory
+- [Theory](Theory)
 - Set up
 
 ## Examples
