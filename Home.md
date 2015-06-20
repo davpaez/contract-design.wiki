@@ -2,7 +2,7 @@
 
 Welcome to this project.
 
-## Authors
+## Author
 * [David Páez](http://davpaez.wordpress.com)
 
 ## Introduction
