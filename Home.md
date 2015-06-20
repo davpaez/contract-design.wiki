@@ -4,7 +4,6 @@ Welcome to this project.
 
 ## Authors
 * [David Páez](http://davpaez.wordpress.com)
-* [Mauricio Sánchez](http://risk-reliability.uniandes.edu.co/wiki/doku.php?id=mauricio_sanchez-silva "Mauricio Sanchez")
 
 ## Introduction
 
