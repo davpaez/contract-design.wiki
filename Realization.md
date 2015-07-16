@@ -1,3 +1,9 @@
+A realization can be executed when there is complete specification of
+
+- all problem parameters
+- a strategy profile
+
+
 # Methods
 The Realization class include the methods:
 
