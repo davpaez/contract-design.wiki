@@ -1,0 +1,1 @@
+Every strategy has the responsibility of producing a sound solution for any possible state of the world that it faces.
