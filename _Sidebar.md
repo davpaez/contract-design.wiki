@@ -9,4 +9,4 @@
 
 # Development
 
-- [Code style](Style)
+- [Guidelines](Guidelines)
