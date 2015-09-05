@@ -33,3 +33,15 @@ The following is the structure tree that comprises the behavior of all the agent
 	- Shock
 
 The second folders in the hierarchy (MandatoryMaint, Shock, etc) are the faculties. Each of them contain class definitions of the Strategies and Rules they implement.
+
+# Actions #
+
+Any action is defined by a set of decision variables that take certain fixed values. Types of actions:
+
+- Inspection
+- Voluntary maintenance
+- Mandatory maintenance
+- Shock
+- Penalty
+
+## Inspection ##
