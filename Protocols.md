@@ -26,5 +26,7 @@ Only the following pair of operations with identical time are admitted in the si
 - Mand. maint. >>> shock
 - None >>> Any operation
 
+The Realization class is responsible for validating the adjacency of the operations at runtime.
+
 #  Voluntary maintenance
 
