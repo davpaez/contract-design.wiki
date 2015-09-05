@@ -11,5 +11,20 @@ Reactive actions include:
 - Penalty fee
 - Mandatory maintenance
 
+Operations are:
+
+- Inspection
+- Voluntary maintenance
+- Mandatory maintenance
+- Shock
+
+Only the following pair of operations with identical time are admitted in the simulation:
+
+- Inspection >>> Mand. maint.
+- Inspection >>> Shock
+- Vol. maint. >>> Shock
+- Mand. maint. >>> shock
+- None >>> Any operation
+
 #  Voluntary maintenance
 
